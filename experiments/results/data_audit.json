@@ -1,0 +1,92 @@
+{
+  "dataset_root": "C:\\Users\\Dell\\OneDrive\\Desktop\\Industrial-Defect-Detector\\data\\mvtec_ad",
+  "categories": {
+    "bottle": {
+      "present": false
+    },
+    "cable": {
+      "present": false
+    },
+    "capsule": {
+      "present": true,
+      "train_good": 219,
+      "test_good": 23,
+      "test_defective": 109,
+      "defect_types": {
+        "crack": 23,
+        "faulty_imprint": 22,
+        "poke": 21,
+        "scratch": 23,
+        "squeeze": 20
+      },
+      "ground_truth_masks": 109,
+      "sample_resolution": [
+        1000,
+        1000
+      ],
+      "sample_mode": "RGB"
+    },
+    "carpet": {
+      "present": false
+    },
+    "grid": {
+      "present": false
+    },
+    "hazelnut": {
+      "present": false
+    },
+    "leather": {
+      "present": false
+    },
+    "metal_nut": {
+      "present": false
+    },
+    "pill": {
+      "present": false
+    },
+    "screw": {
+      "present": false
+    },
+    "tile": {
+      "present": false
+    },
+    "toothbrush": {
+      "present": false
+    },
+    "transistor": {
+      "present": false
+    },
+    "wood": {
+      "present": false
+    },
+    "zipper": {
+      "present": false
+    }
+  },
+  "totals": {
+    "categories_present": 1,
+    "train_good": 219,
+    "test_good": 23,
+    "test_defective": 109,
+    "ground_truth_masks": 109
+  },
+  "preprocessing_in_production": {
+    "resize": [
+      256,
+      256
+    ],
+    "interpolation": "BICUBIC",
+    "center_crop": 256,
+    "normalization_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalization_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "training_augmentation_currently_applied": false
+  }
+}

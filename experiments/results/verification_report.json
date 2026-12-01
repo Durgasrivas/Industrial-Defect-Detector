@@ -1,0 +1,237 @@
+{
+  "dataset_root": "C:\\Users\\Dell\\OneDrive\\Desktop\\Industrial-Defect-Detector\\data\\mvtec_ad",
+  "total_categories": 15,
+  "passed_categories": 1,
+  "all_passed": false,
+  "categories": {
+    "bottle": {
+      "category": "bottle",
+      "exists": false,
+      "train_good_count": 0,
+      "expected_train_good": 209,
+      "test_good_count": 0,
+      "test_defect_types": {},
+      "total_test_defects": 0,
+      "missing_masks": [],
+      "corrupted_files": [],
+      "errors": [
+        "Category directory missing: C:\\Users\\Dell\\OneDrive\\Desktop\\Industrial-Defect-Detector\\data\\mvtec_ad\\bottle"
+      ],
+      "passed": false
+    },
+    "cable": {
+      "category": "cable",
+      "exists": false,
+      "train_good_count": 0,
+      "expected_train_good": 224,
+      "test_good_count": 0,
+      "test_defect_types": {},
+      "total_test_defects": 0,
+      "missing_masks": [],
+      "corrupted_files": [],
+      "errors": [
+        "Category directory missing: C:\\Users\\Dell\\OneDrive\\Desktop\\Industrial-Defect-Detector\\data\\mvtec_ad\\cable"
+      ],
+      "passed": false
+    },
+    "capsule": {
+      "category": "capsule",
+      "exists": true,
+      "train_good_count": 219,
+      "expected_train_good": 219,
+      "test_good_count": 23,
+      "test_defect_types": {
+        "crack": 23,
+        "faulty_imprint": 22,
+        "poke": 21,
+        "scratch": 23,
+        "squeeze": 20
+      },
+      "total_test_defects": 109,
+      "missing_masks": [],
+      "corrupted_files": [],
+      "errors": [],
+      "passed": true
+    },
+    "carpet": {
+      "category": "carpet",
+      "exists": false,
+      "train_good_count": 0,
+      "expected_train_good": 280,
+      "test_good_count": 0,
+      "test_defect_types": {},
+      "total_test_defects": 0,
+      "missing_masks": [],
+      "corrupted_files": [],
+      "errors": [
+        "Category directory missing: C:\\Users\\Dell\\OneDrive\\Desktop\\Industrial-Defect-Detector\\data\\mvtec_ad\\carpet"
+      ],
+      "passed": false
+    },
+    "grid": {
+      "category": "grid",
+      "exists": false,
+      "train_good_count": 0,
+      "expected_train_good": 264,
+      "test_good_count": 0,
+      "test_defect_types": {},
+      "total_test_defects": 0,
+      "missing_masks": [],
+      "corrupted_files": [],
+      "errors": [
+        "Category directory missing: C:\\Users\\Dell\\OneDrive\\Desktop\\Industrial-Defect-Detector\\data\\mvtec_ad\\grid"
+      ],
+      "passed": false
+    },
+    "hazelnut": {
+      "category": "hazelnut",
+      "exists": false,
+      "train_good_count": 0,
+      "expected_train_good": 391,
+      "test_good_count": 0,
+      "test_defect_types": {},
+      "total_test_defects": 0,
+      "missing_masks": [],
+      "corrupted_files": [],
+      "errors": [
+        "Category directory missing: C:\\Users\\Dell\\OneDrive\\Desktop\\Industrial-Defect-Detector\\data\\mvtec_ad\\hazelnut"
+      ],
+      "passed": false
+    },
+    "leather": {
+      "category": "leather",
+      "exists": false,
+      "train_good_count": 0,
+      "expected_train_good": 245,
+      "test_good_count": 0,
+      "test_defect_types": {},
+      "total_test_defects": 0,
+      "missing_masks": [],
+      "corrupted_files": [],
+      "errors": [
+        "Category directory missing: C:\\Users\\Dell\\OneDrive\\Desktop\\Industrial-Defect-Detector\\data\\mvtec_ad\\leather"
+      ],
+      "passed": false
+    },
+    "metal_nut": {
+      "category": "metal_nut",
+      "exists": false,
+      "train_good_count": 0,
+      "expected_train_good": 220,
+      "test_good_count": 0,
+      "test_defect_types": {},
+      "total_test_defects": 0,
+      "missing_masks": [],
+      "corrupted_files": [],
+      "errors": [
+        "Category directory missing: C:\\Users\\Dell\\OneDrive\\Desktop\\Industrial-Defect-Detector\\data\\mvtec_ad\\metal_nut"
+      ],
+      "passed": false
+    },
+    "pill": {
+      "category": "pill",
+      "exists": false,
+      "train_good_count": 0,
+      "expected_train_good": 267,
+      "test_good_count": 0,
+      "test_defect_types": {},
+      "total_test_defects": 0,
+      "missing_masks": [],
+      "corrupted_files": [],
+      "errors": [
+        "Category directory missing: C:\\Users\\Dell\\OneDrive\\Desktop\\Industrial-Defect-Detector\\data\\mvtec_ad\\pill"
+      ],
+      "passed": false
+    },
+    "screw": {
+      "category": "screw",
+      "exists": false,
+      "train_good_count": 0,
+      "expected_train_good": 320,
+      "test_good_count": 0,
+      "test_defect_types": {},
+      "total_test_defects": 0,
+      "missing_masks": [],
+      "corrupted_files": [],
+      "errors": [
+        "Category directory missing: C:\\Users\\Dell\\OneDrive\\Desktop\\Industrial-Defect-Detector\\data\\mvtec_ad\\screw"
+      ],
+      "passed": false
+    },
+    "tile": {
+      "category": "tile",
+      "exists": false,
+      "train_good_count": 0,
+      "expected_train_good": 230,
+      "test_good_count": 0,
+      "test_defect_types": {},
+      "total_test_defects": 0,
+      "missing_masks": [],
+      "corrupted_files": [],
+      "errors": [
+        "Category directory missing: C:\\Users\\Dell\\OneDrive\\Desktop\\Industrial-Defect-Detector\\data\\mvtec_ad\\tile"
+      ],
+      "passed": false
+    },
+    "toothbrush": {
+      "category": "toothbrush",
+      "exists": false,
+      "train_good_count": 0,
+      "expected_train_good": 60,
+      "test_good_count": 0,
+      "test_defect_types": {},
+      "total_test_defects": 0,
+      "missing_masks": [],
+      "corrupted_files": [],
+      "errors": [
+        "Category directory missing: C:\\Users\\Dell\\OneDrive\\Desktop\\Industrial-Defect-Detector\\data\\mvtec_ad\\toothbrush"
+      ],
+      "passed": false
+    },
+    "transistor": {
+      "category": "transistor",
+      "exists": false,
+      "train_good_count": 0,
+      "expected_train_good": 213,
+      "test_good_count": 0,
+      "test_defect_types": {},
+      "total_test_defects": 0,
+      "missing_masks": [],
+      "corrupted_files": [],
+      "errors": [
+        "Category directory missing: C:\\Users\\Dell\\OneDrive\\Desktop\\Industrial-Defect-Detector\\data\\mvtec_ad\\transistor"
+      ],
+      "passed": false
+    },
+    "wood": {
+      "category": "wood",
+      "exists": false,
+      "train_good_count": 0,
+      "expected_train_good": 247,
+      "test_good_count": 0,
+      "test_defect_types": {},
+      "total_test_defects": 0,
+      "missing_masks": [],
+      "corrupted_files": [],
+      "errors": [
+        "Category directory missing: C:\\Users\\Dell\\OneDrive\\Desktop\\Industrial-Defect-Detector\\data\\mvtec_ad\\wood"
+      ],
+      "passed": false
+    },
+    "zipper": {
+      "category": "zipper",
+      "exists": false,
+      "train_good_count": 0,
+      "expected_train_good": 240,
+      "test_good_count": 0,
+      "test_defect_types": {},
+      "total_test_defects": 0,
+      "missing_masks": [],
+      "corrupted_files": [],
+      "errors": [
+        "Category directory missing: C:\\Users\\Dell\\OneDrive\\Desktop\\Industrial-Defect-Detector\\data\\mvtec_ad\\zipper"
+      ],
+      "passed": false
+    }
+  }
+}
